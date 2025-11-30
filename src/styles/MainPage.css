@@ -1,0 +1,53 @@
+.mainpage-container {
+  min-height: 82vh;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.site-description {
+width: 95%;
+  margin: 2rem 0;
+}
+
+.site-description h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.content-section {
+  width: 95%;
+}
+
+.content-section h2{
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.article-div h3 {
+  background-color: coral;
+  padding: 0.2rem;
+}
+
+.article-div div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.5rem 0 1rem 0;
+}
+
+.article-div button {
+  width: 10%;
+  height: 2.5rem;
+  background-color: darkgrey;
+  border: none;
+}
+
+.article-div img {
+  width: 70%;
+  height: 12rem;
+}

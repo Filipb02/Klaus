@@ -1,0 +1,46 @@
+header {
+  width: 100%;
+  min-height: 10vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background-color: cornflowerblue;
+  border-bottom: blue 2px solid;
+}
+
+nav {
+  width: 20%
+}
+
+h1 {
+  width: 60%;
+}
+
+.logo-container {
+  width: 20%;
+}
+
+.menu {
+  width: 100%;
+  height: 90vh;
+  top: 10vh;
+  position: absolute;
+  background-color: darkblue;
+  transition: transform 0.4s ease-in-out;
+  transform: translateX(-100%);
+}
+
+.menu li {
+  list-style: none;
+  margin: 2rem 0;
+  font-size: 1.5rem;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+}
+
+.open {
+  transform: translateX(0);
+}
