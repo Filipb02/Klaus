@@ -1,0 +1,44 @@
+[
+  {
+    "id": "zoomies", 
+    "name": "Zoomies Gijak'Golnauk",
+    "race": "Half-Orc",
+    "level": 8,
+    "classes": [
+      { "Warlock": 7, "Subclass": "The Hexblade" },
+      { "Paladin": 1, "Subclass": "" }
+    ],
+    "backstory": "..."
+  },
+  {
+    "id": "bengan",
+    "name": "Bengan af Nord",
+    "race": "Tiefling",
+    "level": 8,
+    "classes": [
+      { "Wizard": 8, "Subclass": "School of Evocation" }
+    ],
+    "backstory": "..."
+  },
+  {
+    "id": "zhir",
+    "name": "Zhir",
+    "race": "Elf",
+    "level": 8,
+    "classes": [
+      { "Rogue": 4, "Subclass": "Thief" },
+      { "Druid": 4, "Subclass": "Circle of The Land" }
+    ],
+    "backstory": "..."
+  },
+  {
+    "id": "shawn",
+    "name": "Shawn Demain",
+    "race": "Goliath",
+    "level": 8,
+    "classes": [
+      { "Fighter": 8, "Subclass": "Champion" }
+    ],
+    "backstory": "..."
+  }
+]

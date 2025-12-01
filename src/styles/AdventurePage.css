@@ -1,3 +1,8 @@
 .adventure-container {
-  min-height: 82vh;
+  min-height: 92vh;
+  padding-top: 10vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }

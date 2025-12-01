@@ -1,5 +1,6 @@
 import MainPage from "./pages/MainPage";
-import CharactersPage from "./pages/CharactersPage"; 
+import CharactersPage from "./pages/CharactersPage";
+import CharacterDetailPage from "./pages/CharacterDetailPage";
 import AdventuresPage from "./pages/AdventuresPage";
 import StoriesPage from "./pages/StoriesPage";
 import Header from "./components/Header";
@@ -14,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<MainPage />} />
         <Route path="/characters" element={<CharactersPage />} />
+        <Route path="/characters/:id" element={<CharacterDetailPage />} />
         <Route path="/adventures" element={<AdventuresPage />} />
         <Route path="/stories" element={<StoriesPage />} />
       </Routes>

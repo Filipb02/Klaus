@@ -1,0 +1,8 @@
+.character-detail-container {
+  min-height: 92vh;
+  padding-top: 10vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

@@ -1,11 +1,13 @@
 header {
   width: 100%;
   min-height: 10vh;
+  position: fixed;
   display: flex;
   align-items: center;
   text-align: center;
   background-color: cornflowerblue;
   border-bottom: blue 2px solid;
+  z-index: 1;
 }
 
 nav {
@@ -24,10 +26,11 @@ h1 {
   width: 100%;
   height: 90vh;
   top: 10vh;
-  position: absolute;
+  position: fixed;
   background-color: darkblue;
   transition: transform 0.4s ease-in-out;
   transform: translateX(-100%);
+  z-index: 1;
 }
 
 .menu li {
