@@ -23,6 +23,7 @@ function CharacterDetailPage() {
       <h2>{character.name}</h2>
       <p>Race: {character.race}</p>
       <p>Level {character.level}</p>
+      <p>{character.backstory}</p>
     </main>);
 }
 

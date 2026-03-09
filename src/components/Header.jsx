@@ -8,8 +8,10 @@ function Header() {
   return (
     <header>
       <nav>
-        <button className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
-          ☰
+        <button className={`hamburger ${menuOpen ? "active" : ""}`} onClick={() => setMenuOpen(!menuOpen)}>
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
         <ul className={`menu ${menuOpen ? "open" : ""}`}>
           <li onClick={() => setMenuOpen(false)}>

@@ -8,7 +8,7 @@
       { "Warlock": 7, "Subclass": "The Hexblade" },
       { "Paladin": 1, "Subclass": "" }
     ],
-    "backstory": "..."
+    "backstory": "Arthas Menethil was the prince of Lordaeron and the only son of Terenas Menethil II. Arthas was an idealistic, yet somewhat rash, young man who dreamed of one day succeeding his father as king of Lordaeron. Arthas became an apprentice paladin at nineteen and served as a favorite pupil of Uther the Lightbringer. Though Arthas loved the kindly Uther like an uncle, he longed to take command of his own destiny and become a hero like the brave veterans who fought the orcs during the Second War. Despite the heartache he felt when his brief affair with the sorceress Jaina Proudmoore came to an end, Arthas remained remarkably committed to his roles as both the prince of Lordaeron and as a holy paladin. He had a deep reverence for the Light and wanted nothing more than to safeguard his beloved people from harm. Arthas was inducted into Knights of the Silver Hand at the age of 19. The ceremony was held in the Cathedral of Light in Stormwind City, and was attended by prominent figures such as Genn Greymane, Thoras Trollbane, Daelin Proudmoore, and Jaina Proudmoore, whom Arthas had not seen since childhood. Archbishop Alonsus Faol led the initiation process, which included four of the five original paladins: Uther, Tirion Fordring, Saidan Dathrohan, and Gavinrad the Dire. Arthas was presented with the holy warhammer called Light's Vengeance by Gavinrad, and had the ceremonial silver plates placed upon his shoulders by Uther. While in Stormwind, Arthas visited the newly crowned king, Varian Wrynn, and sparred with him while recounting old memories. He also met the recently born prince, Anduin Wrynn, who gripped his finger."
   },
   {
     "id": "bengan",
@@ -18,7 +18,7 @@
     "classes": [
       { "Wizard": 8, "Subclass": "School of Evocation" }
     ],
-    "backstory": "..."
+    "backstory": "Gandalf is often described as quick to anger, and equally quick to laugh. His deep wisdom and compassion clearly derived from the patience he learned in Valinor, just as his care for all creatures of good will must have come from his strong sense of compassion for the weak. Both his patience and sense of kindness were revealed again and again, extending even to the servants of his enemies. Keen observers of Gandalf often detected a veiled power, usually revealed in his eyes, which appeared deep and wise. He was alternately affectionate and brusque; he often surprised others with his bluntness when time was of the essence. Gandalf consistently upbraided foolish behaviour, but also richly rewarded those who acted with good intentions. Hobbits appealed to him more than to the other Wizards, and he went often to the Shire for respite from errands. His attachment was likely because the Shire was of more bliss and peaceful than other inhabited realms of Middle-earth."
   },
   {
     "id": "zhir",

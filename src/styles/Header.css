@@ -47,3 +47,44 @@ h1 {
 .open {
   transform: translateX(0);
 }
+
+.hamburger {  
+  background-color: transparent;
+  position: relative;
+  border: none;
+  width: 2rem;
+  height: 2rem;
+}
+
+.hamburger span {
+  height: 5px;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  left: 50%;
+  border-radius: 25px;
+  transform: translate(-50%, -50%);
+  transition: .3s ease;
+}
+
+.hamburger span:nth-child(1) {
+  top: 20%;
+}
+
+.hamburger span:nth-child(3) {
+  top: 80%;
+}
+
+.active span:nth-child(1) {
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.active span:nth-child(2) {
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.active span:nth-child(3) {
+  opacity: 0;
+}
